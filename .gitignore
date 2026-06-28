@@ -1,0 +1,22 @@
+# Environment & Secrets
+.env
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.egg-info/
+dist/
+build/
+
+# Vector Store (large binary files, rebuild locally)
+vector_store/
+
+# Logs & Debug
+debug.log
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
