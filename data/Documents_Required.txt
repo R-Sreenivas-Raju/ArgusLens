@@ -1,0 +1,25 @@
+Documents Required for Each Loan
+
+Personal Loan:
+- Aadhaar Card
+- PAN Card
+- Last 3 Salary Slips
+- Bank Statement (6 months)
+
+Home Loan:
+- Property Documents
+- Income Proof
+- PAN & Aadhaar
+- Employment Proof
+
+Auto Loan:
+- Driving License
+- Vehicle Quotation
+- ID Proof
+- Address Proof
+
+Education Loan:
+- Admission Letter
+- Fee Structure
+- Guardian's PAN Card
+- Academic Records

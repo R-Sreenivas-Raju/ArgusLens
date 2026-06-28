@@ -1,0 +1,59 @@
+ArgusLens — Internal Banking Loan Policy Document
+
+=== REPAYMENT TERMS ===
+
+Personal Loan:
+- Tenure: 1 to 5 years
+- EMI starts 30 days after disbursal
+- Prepayment allowed after 12 months with a 2% foreclosure charge
+
+Home Loan:
+- Tenure: 5 to 30 years
+- EMI starts 1 month after possession or disbursal, whichever is earlier
+- Prepayment allowed at any time; no foreclosure charge for floating rate loans
+- Fixed rate loans carry a 1.5% prepayment penalty
+
+Auto Loan:
+- Tenure: 1 to 7 years
+- EMI starts 30 days after vehicle registration
+- Foreclosure charge: 3% of outstanding principal if closed within 2 years, 1.5% thereafter
+
+Education Loan:
+- Tenure: Up to 15 years including moratorium period
+- Moratorium: Course duration + 6 months (no EMI during this period)
+- No prepayment charges
+
+=== PROCESSING FEES ===
+
+Personal Loan: 2% of loan amount (max Rs. 10,000)
+Home Loan: 0.5% of loan amount (max Rs. 20,000)
+Auto Loan: 1% of loan amount (max Rs. 5,000)
+Education Loan: No processing fee
+
+=== FORECLOSURE PENALTIES ===
+
+- Personal Loan: 2% of outstanding principal
+- Home Loan (Fixed Rate): 1.5% of outstanding principal
+- Home Loan (Floating Rate): Nil
+- Auto Loan (within 2 years): 3% of outstanding principal
+- Auto Loan (after 2 years): 1.5% of outstanding principal
+- Education Loan: Nil
+
+=== LATE PAYMENT CHARGES ===
+
+A penal interest of 2% per month is charged on the overdue EMI amount.
+Grace period: 3 days from EMI due date before penal interest applies.
+
+=== INSURANCE ===
+
+- Home Loan: Mandatory home insurance; optional life insurance cover
+- Personal Loan: Optional credit life insurance available
+- Auto Loan: Comprehensive vehicle insurance mandatory for loan tenure
+
+=== GENERAL GUIDELINES ===
+
+- All loans are subject to credit appraisal and internal approval process.
+- Customers must maintain a minimum bank balance of Rs. 5,000 in their savings account.
+- KYC must be completed before disbursement.
+- Joint applicants are permitted for Home and Education loans.
+- Co-applicant's income may be considered for enhanced loan eligibility.

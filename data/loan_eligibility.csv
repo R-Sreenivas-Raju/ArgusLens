@@ -1,0 +1,5 @@
+LoanType,MinIncome,MinCreditScore,MaxAmount,MinAge,MaxAge,MaxTenureYears
+Personal,25000,650,500000,21,60,5
+Home,40000,700,10000000,21,65,30
+Auto,20000,620,2000000,18,60,7
+Education,15000,600,2000000,16,35,15
